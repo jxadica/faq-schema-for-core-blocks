@@ -8,13 +8,18 @@ import { addFilter } from '@wordpress/hooks';
 import { __ } from '@wordpress/i18n';
 
 /**
- * Adds the "FAQ Schema" sidebar panel to the Accordion block.
+ * Internal dependencies
+ */
+import { SUPPORTED_BLOCKS } from './constants';
+
+/**
+ * Adds the "FAQ Schema" sidebar panel to the Accordion and Details blocks.
  */
 const withFaqSchemaControl = createHigherOrderComponent(
 	( BlockEdit ) => ( props ) => {
 		const { name, attributes, setAttributes } = props;
 
-		if ( name !== 'core/accordion' ) {
+		if ( ! SUPPORTED_BLOCKS.includes( name ) ) {
 			return <BlockEdit { ...props } />;
 		}
 
