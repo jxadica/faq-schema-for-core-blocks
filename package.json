@@ -10,6 +10,7 @@
 		"start": "wp-scripts start",
 		"format": "wp-scripts format",
 		"lint:js": "wp-scripts lint-js",
+		"test": "node --test tests/e2e.mjs",
 		"env:start": "wp-env start --runtime=playground",
 		"env:start:docker": "wp-env start",
 		"env:stop": "wp-env stop",
