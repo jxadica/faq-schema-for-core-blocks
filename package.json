@@ -1,0 +1,29 @@
+{
+	"name": "faq-schema-for-core-blocks",
+	"version": "1.0.0",
+	"description": "FAQPage JSON-LD for the core Accordion and Details blocks.",
+	"private": true,
+	"author": "Khadija Janaliyeva",
+	"license": "GPL-2.0-or-later",
+	"scripts": {
+		"build": "wp-scripts build",
+		"start": "wp-scripts start",
+		"format": "wp-scripts format",
+		"lint:js": "wp-scripts lint-js",
+		"env:start": "wp-env start --runtime=playground",
+		"env:start:docker": "wp-env start",
+		"env:stop": "wp-env stop",
+		"plugin-zip": "wp-scripts plugin-zip"
+	},
+	"files": [
+		"faq-schema-for-core-blocks.php",
+		"includes",
+		"build",
+		"LICENSE",
+		"README.md"
+	],
+	"devDependencies": {
+		"@wordpress/env": "^12.4.1",
+		"@wordpress/scripts": "^35.0.0"
+	}
+}
