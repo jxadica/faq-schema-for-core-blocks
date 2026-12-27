@@ -14,3 +14,9 @@
  */
 
 defined( 'ABSPATH' ) || exit;
+
+define( 'FSFCB_FILE', __FILE__ );
+define( 'FSFCB_PATH', plugin_dir_path( __FILE__ ) );
+
+require_once FSFCB_PATH . 'includes/attributes.php';
+require_once FSFCB_PATH . 'includes/editor.php';
