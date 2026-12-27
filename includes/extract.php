@@ -91,7 +91,7 @@ function fsfcb_extract_details( $processor ) {
 
 	$question = fsfcb_read_text( $processor, $processor->get_current_depth() );
 
-	// The block saves the word "Details" when the author leaves the summary empty.
+	// The block can save the word "Details" when the author leaves the summary empty.
 	if ( 'Details' === $question ) {
 		return array();
 	}
@@ -119,6 +119,9 @@ function fsfcb_read_text( $processor, $depth ) {
 	while ( $processor->next_token() && $processor->get_current_depth() >= $depth ) {
 		if ( '#text' === $processor->get_token_type() ) {
 			$text .= $processor->get_modifiable_text();
+		} elseif ( 'true' === $processor->get_attribute( 'aria-hidden' ) && $processor->expects_closer() ) {
+			// Decoration such as the Accordion's "+" icon: read past it and drop it.
+			fsfcb_read_text( $processor, $processor->get_current_depth() );
 		} elseif ( in_array( $processor->get_tag(), $breaking_tags, true ) ) {
 			$text .= ' ';
 		}
