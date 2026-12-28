@@ -6,8 +6,7 @@ WordPress has good blocks for showing questions and answers, but neither describ
 
 > **About Google:** Google [stopped showing FAQ rich results](https://developers.google.com/search/updates) on 7 May 2026. This plugin outputs valid schema.org data, but it will **not** produce FAQ drop-downs in Google Search.
 
-![Screenshot: the FAQ Schema panel in the block sidebar](docs/screenshot.png)
-<!-- TODO: add the screenshot or GIF at docs/screenshot.png -->
+![Screenshot: the FAQ Schema panel in the block sidebar](docs/screenshot.jpg)
 
 ## Features
 
